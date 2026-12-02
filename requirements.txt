@@ -1,0 +1,8 @@
+# The examples use the Python standard library only — nothing is required to run them.
+# Python 3.9 or newer.
+#
+# Optional, if you want to rewrite an example with a real HTTP client:
+# requests>=2.31.0
+#
+# Optional, for type checking:
+# mypy>=1.10.0
